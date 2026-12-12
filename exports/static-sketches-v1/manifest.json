@@ -1,0 +1,47 @@
+[
+  {
+    "file": "images/robot-desk-scenes-v1.png",
+    "bytes": 1266339,
+    "sha256": "6758e787240efa4b875d3bcedc69ed748edc00d6171d788e052efd3e297c44aa"
+  },
+  {
+    "file": "images/robot-leisure-angry-scenes-v1.png",
+    "bytes": 1258632,
+    "sha256": "1fe33b7260f225a1ecd324fbb92513b47dc330665993b76e5bb365cdae682d5c"
+  },
+  {
+    "file": "images/robot-angry-kicks-pc-static-v2.png",
+    "bytes": 817469,
+    "sha256": "a9f727cf62c981e79b2567b44b76710d04198feedefc075e290fe86e400d4a6c"
+  },
+  {
+    "file": "images/robot-colour-actions-v1.png",
+    "bytes": 1259275,
+    "sha256": "bf976491e4c4e5c39280de9254a4b593bf992879323b8088b4c92ac314d6f71f"
+  },
+  {
+    "file": "images/robot-head-emotions-v1.png",
+    "bytes": 1464221,
+    "sha256": "4bf17becee9089cd8009dcb33148eadb215b4fa470f67a7ef4b90cb776ed3c16"
+  },
+  {
+    "file": "images/robot-eye-statuses-v2.png",
+    "bytes": 1272421,
+    "sha256": "4cb425c7ea8691804b143963195b3c082f0d4b9a7acadfddb3d958f69c367add"
+  },
+  {
+    "file": "images/robot-statuses-v1.png",
+    "bytes": 1172502,
+    "sha256": "493647bf4abc7be78c7919ff7c9fbb0dcdb162c9935984db5160c83eff7f9db1"
+  },
+  {
+    "file": "images/robot-angry-kicks-desk-v1.png",
+    "bytes": 883789,
+    "sha256": "5a3a7293f37fa504146e49e5daff737b80015b95056fc90c72150a4629ad04e1"
+  },
+  {
+    "file": "images/spark-directions-v1.png",
+    "bytes": 1617101,
+    "sha256": "c485c5272edd13daca1d131c8fd077ec6ab4cda28c0652f9269f289398b22f9d"
+  }
+]
