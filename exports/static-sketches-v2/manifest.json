@@ -1,0 +1,102 @@
+[
+  {
+    "file": "ANIMATION-PLAN.md",
+    "bytes": 4416,
+    "sha256": "5cca198caa2563265bcc644860eaee5579ca47957c39d36b91a857e84aed1ea8"
+  },
+  {
+    "file": "GENERATION-PROMPTS.json",
+    "bytes": 10353,
+    "sha256": "330b23daf43c3f9c2f3920bf0cadc1fbab2c1e352a2dfcc71d76c09dbd77f02a"
+  },
+  {
+    "file": "history/images/catalog-muted-reference-v2.png",
+    "bytes": 1032200,
+    "sha256": "0d6846f82ebd1b5f996aad2030e9ed6caea0faf9560f371937244d9142c550ab"
+  },
+  {
+    "file": "history/images/robot-angry-kicks-desk-v1.png",
+    "bytes": 883789,
+    "sha256": "5a3a7293f37fa504146e49e5daff737b80015b95056fc90c72150a4629ad04e1"
+  },
+  {
+    "file": "history/images/robot-angry-kicks-pc-static-v2.png",
+    "bytes": 817469,
+    "sha256": "a9f727cf62c981e79b2567b44b76710d04198feedefc075e290fe86e400d4a6c"
+  },
+  {
+    "file": "history/images/robot-colour-actions-v1.png",
+    "bytes": 1259275,
+    "sha256": "bf976491e4c4e5c39280de9254a4b593bf992879323b8088b4c92ac314d6f71f"
+  },
+  {
+    "file": "history/images/robot-desk-scenes-v1.png",
+    "bytes": 1266339,
+    "sha256": "6758e787240efa4b875d3bcedc69ed748edc00d6171d788e052efd3e297c44aa"
+  },
+  {
+    "file": "history/images/robot-eye-statuses-v2.png",
+    "bytes": 1272421,
+    "sha256": "4cb425c7ea8691804b143963195b3c082f0d4b9a7acadfddb3d958f69c367add"
+  },
+  {
+    "file": "history/images/robot-head-emotions-v1.png",
+    "bytes": 1464221,
+    "sha256": "4bf17becee9089cd8009dcb33148eadb215b4fa470f67a7ef4b90cb776ed3c16"
+  },
+  {
+    "file": "history/images/robot-leisure-angry-scenes-v1.png",
+    "bytes": 1258632,
+    "sha256": "1fe33b7260f225a1ecd324fbb92513b47dc330665993b76e5bb365cdae682d5c"
+  },
+  {
+    "file": "history/images/robot-statuses-v1.png",
+    "bytes": 1172502,
+    "sha256": "493647bf4abc7be78c7919ff7c9fbb0dcdb162c9935984db5160c83eff7f9db1"
+  },
+  {
+    "file": "history/images/spark-directions-v1.png",
+    "bytes": 1617101,
+    "sha256": "c485c5272edd13daca1d131c8fd077ec6ab4cda28c0652f9269f289398b22f9d"
+  },
+  {
+    "file": "images/body-core-v3.png",
+    "bytes": 1603255,
+    "sha256": "c7862fcf084f9bd62ccdba16a35247d750e8c68af3bbcf89b5ee2241a2869f6b"
+  },
+  {
+    "file": "images/catalog-muted-no-antennas-v2.png",
+    "bytes": 2108030,
+    "sha256": "0ce38f771bb0b73597f2753671447994fef7693c917ecd70f0acaa5f8940116d"
+  },
+  {
+    "file": "images/heads-core-v3.png",
+    "bytes": 1292916,
+    "sha256": "63fc553f28d5820764503892b1fe0c491ab8309931c80eccd6a15e0cb5419086"
+  },
+  {
+    "file": "images/led-core-v3.png",
+    "bytes": 1530500,
+    "sha256": "71be9e2980e62b1dcf1f3d94fc3929a4c17ec47845301e97164ecb78ace65ad1"
+  },
+  {
+    "file": "images/special-matched-v3.png",
+    "bytes": 1326821,
+    "sha256": "45568444cbf3d6a7b938047f11057cc15d87ed779ca58f58ee64e39da9d6d3a2"
+  },
+  {
+    "file": "index.html",
+    "bytes": 20417,
+    "sha256": "4bb503f798ba30c201111a96060526e216f056cd90550765548e09faba6b6296"
+  },
+  {
+    "file": "README.md",
+    "bytes": 1349,
+    "sha256": "eba1e6bb2672e9622f3cb56f52a9f146b339a5cc5e3b3607c50b0c4484f7a83d"
+  },
+  {
+    "file": "STATE-MAP.json",
+    "bytes": 13204,
+    "sha256": "095bf346485cb4a7c9f5854fd8332c1c36d9a865f330023470650bbee2640020"
+  }
+]

@@ -1,0 +1,523 @@
+{
+  "version": 2,
+  "baseline": "images/catalog-muted-no-antennas-v2.png",
+  "status": "concept artwork; production cleanup pending",
+  "sizes_mm_proposed": {
+    "led": 4,
+    "head": 8,
+    "body": 16
+  },
+  "question_rule": {
+    "independent_of_execution": true,
+    "may_continue_working": true,
+    "implies_human_shell_ownership": false
+  },
+  "core": [
+    {
+      "id": "disconnected",
+      "label": "Disconnected",
+      "meaning": "AI disconnected / human-only mode. Sleep pose is the visual metaphor.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 0
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 0
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 0
+        }
+      }
+    },
+    {
+      "id": "ready",
+      "label": "Ready",
+      "meaning": "Connected and idle.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 0
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 0
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 0
+        }
+      }
+    },
+    {
+      "id": "thinking",
+      "label": "Thinking",
+      "meaning": "Considering the task; expression does not grant shell ownership.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 0
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 0
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 0
+        }
+      }
+    },
+    {
+      "id": "working",
+      "label": "Working",
+      "meaning": "Actively executing; shell ownership comes from the application.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 0
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 0
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 0
+        }
+      }
+    },
+    {
+      "id": "waiting-tool",
+      "label": "Waiting for tool",
+      "meaning": "External tool or script is running; not a request for human input.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 1
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 1
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 1
+        }
+      }
+    },
+    {
+      "id": "question",
+      "label": "Has a question",
+      "meaning": "Pending question; work MAY CONTINUE. Not a stop or ownership signal.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 1
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 1
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 1
+        }
+      }
+    },
+    {
+      "id": "finished",
+      "label": "Finished / human turn",
+      "meaning": "Result available; application confirms actual release of control.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 1
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 1
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 1
+        }
+      }
+    },
+    {
+      "id": "uncertain",
+      "label": "Uncertain",
+      "meaning": "Expressive uncertainty; not a calibrated confidence score.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 1
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 1
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 1
+        }
+      }
+    },
+    {
+      "id": "blocked",
+      "label": "Blocked",
+      "meaning": "Cannot proceed without resolving a stated obstacle; not anger.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 2
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 2
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 0,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "error",
+      "label": "Error",
+      "meaning": "An actual reported error, distinct from an angry expression.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 2
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 2
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 1,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "angry",
+      "label": "Angry",
+      "meaning": "Playful frustration; not error telemetry.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 2
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 2
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 2,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "delighted",
+      "label": "Delighted",
+      "meaning": "Expressive delight; not proof of correctness.",
+      "variants": {
+        "led": {
+          "file": "images/led-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 2
+        },
+        "head": {
+          "file": "images/heads-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 2
+        },
+        "body": {
+          "file": "images/body-core-v3.png",
+          "columns": 4,
+          "rows": 3,
+          "column": 3,
+          "row": 2
+        }
+      }
+    }
+  ],
+  "special": [
+    {
+      "id": "energised",
+      "label": "Energised / full charge",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 0,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 0,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 0,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "low-energy",
+      "label": "Low energy",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 1,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 1,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 1,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "overheated",
+      "label": "Overheated",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 2,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 2,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 2,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "frozen",
+      "label": "Frozen",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 3,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 3,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 3,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "repair",
+      "label": "Repair",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 4,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 4,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 4,
+          "row": 2
+        }
+      }
+    },
+    {
+      "id": "electric",
+      "label": "Electric energy",
+      "meaning": "Playful metaphor unless explicitly backed by real application telemetry; never infer quotas, battery or temperature from artwork.",
+      "variants": {
+        "led": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 5,
+          "row": 0
+        },
+        "head": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 5,
+          "row": 1
+        },
+        "body": {
+          "file": "images/special-matched-v3.png",
+          "columns": 6,
+          "rows": 3,
+          "column": 5,
+          "row": 2
+        }
+      }
+    }
+  ]
+}

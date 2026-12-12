@@ -1,38 +1,69 @@
 # Roboticons
 
-## Static sketch collection
+## Primary collection - muted and antenna-free
 
-The current collection contains **26 robot sketches** on eight source images,
-plus a separate historical sheet with 16 initial spark variants.
+The approved visual basis is the quiet silver/blue-grey catalogue below. Earlier
+bright-body drawings are retained as history. No antennas; restrained cyan face
+light, navy screens and small local colour accents.
 
-- [Browse the source PNG images](exports/static-sketches-v1/images/).
-- [Download the complete static collection ZIP](exports/roboticons-static-sketches-v1.zip?raw=true).
-- [Gallery HTML](exports/static-sketches-v1/index.html): download the ZIP, extract
-  it and open `index.html` to use the light/dark and 8mm/16mm preview controls.
-  GitHub's file viewer displays HTML source rather than running this gallery.
-- [File checksums](exports/static-sketches-v1/manifest.json).
+![Primary antenna-free robot catalogue](exports/static-sketches-v2/images/catalog-muted-no-antennas-v2.png)
 
-### Full-body scenes
+- [Download the current complete ZIP](exports/roboticons-static-sketches-v2.zip?raw=true).
+- [Primary PNGs and supplements](exports/static-sketches-v2/images/).
+- [Gallery HTML](exports/static-sketches-v2/index.html): download/extract the ZIP
+  and open `index.html` for light/dark and trial 4/8/16mm views. GitHub displays
+  HTML source; this gallery is not a hosted website.
+- [State map](exports/static-sketches-v2/STATE-MAP.json) and
+  [file checksums](exports/static-sketches-v2/manifest.json).
+- [Plan for faithful animated icons](ANIMATION-PLAN.md).
 
-![Typing, waiting for a script, thinking and sleeping](exports/static-sketches-v1/images/robot-desk-scenes-v1.png)
+## One vocabulary, three scales
 
-![Dumbbells, coffee, treadmill and anger](exports/static-sketches-v1/images/robot-leisure-angry-scenes-v1.png)
+| Format | Intended role | Trial cell |
+| --- | --- | --- |
+| LED face | Small icons | 4mm / about 15 CSS px |
+| Head with ears | Medium icons | 8mm / about 30 CSS px |
+| Full-body scene | Large icons | 16mm / about 60 CSS px |
 
-![Angry robot kicking a real computer desk](exports/static-sketches-v1/images/robot-angry-kicks-pc-static-v2.png)
+Physical screen size depends on monitor scale and zoom. These sizes are review
+proposals, not fixed product requirements.
 
-### Compact heads
+New matched supplements cover 12 core states and 6 special accents across all
+three scales: **54 coordinated concept variants**, in addition to the primary
+catalogue. Core states: disconnected, ready, thinking, working, waiting for a
+tool, has a question, finished/human turn, uncertain, blocked, error, angry and
+delighted. Special accents: energised, low energy, overheated, frozen, repair and
+electric energy. Special accents are playful metaphors unless application
+telemetry explicitly supplies an actual meaning.
 
-![Working, waiting for a script, question and finished](exports/static-sketches-v1/images/robot-colour-actions-v1.png)
+A pending question may coexist with ongoing work. It does not automatically
+stop execution, transfer control or mean the human owns the shell.
 
-The current character is a colourful robot without an antenna. Heads target
-8mm cells; full-body scenes target 16mm cells. These are static concept sketches,
-not production cutouts or animations. A pending question may coexist with ongoing
-work; it does not automatically mean stopped execution or human shell ownership.
+### Small - LED faces
 
-The [initial design brief](DESIGN-BRIEF.md) is retained as historical context;
-the current robot artwork and interaction notes above supersede its early visual
-directions. The gallery keeps intermediate variants and rejected sparks labelled
-as design history.
+![Twelve matched LED states](exports/static-sketches-v2/images/led-core-v3.png)
+
+### Medium - heads
+
+![Twelve matched head states](exports/static-sketches-v2/images/heads-core-v3.png)
+
+### Large - full-body scenes
+
+![Twelve matched full-body states](exports/static-sketches-v2/images/body-core-v3.png)
+
+### Special accents in all three formats
+
+![Six special accents across LED, head and full body](exports/static-sketches-v2/images/special-matched-v3.png)
+
+These are static review sheets. Individual production cutouts, alpha-edge
+cleanup, layered animation sources and new animations remain future work.
+
+## History
+
+The current ZIP includes previous PNGs and the original supplied catalogue under
+`history/`. The [previous collection](exports/static-sketches-v1/index.html) and
+[initial design brief](DESIGN-BRIEF.md) remain available, but do not override the
+current muted antenna-free baseline.
 
 ## Licensing
 
