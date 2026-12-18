@@ -1,0 +1,1495 @@
+{
+  "name": "Roboticons Motion 01",
+  "seconds": 6,
+  "rasterSampleRate": 24,
+  "items": [
+    {
+      "id": "disconnected",
+      "ru": "Отключён",
+      "en": "Disconnected",
+      "group": "status",
+      "still": 2,
+      "note": "За терминалом только человек. Погашенные глаза и разомкнутый контакт.",
+      "assets": {
+        "led": {
+          "vector": "led/disconnected.svg",
+          "animation": "led/disconnected.apng",
+          "animatedPixels": 64,
+          "still": "led/disconnected.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/disconnected.svg",
+          "animation": "head/disconnected.apng",
+          "animatedPixels": 112,
+          "still": "head/disconnected.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/disconnected.svg",
+          "animation": "scene/disconnected.apng",
+          "animatedPixels": 192,
+          "still": "scene/disconnected.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "ready",
+      "ru": "Свободен",
+      "en": "Ready",
+      "group": "status",
+      "still": 0,
+      "note": "На связи. Можно дать задачу.",
+      "assets": {
+        "led": {
+          "vector": "led/ready.svg",
+          "animation": "led/ready.apng",
+          "animatedPixels": 64,
+          "still": "led/ready.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/ready.svg",
+          "animation": "head/ready.apng",
+          "animatedPixels": 112,
+          "still": "head/ready.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/ready.svg",
+          "animation": "scene/ready.apng",
+          "animatedPixels": 192,
+          "still": "scene/ready.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "working",
+      "ru": "Работает",
+      "en": "Working",
+      "group": "status",
+      "still": 3.3,
+      "note": "Печатает в две руки. Когда особенно разгоняется, выпускает пар.",
+      "assets": {
+        "led": {
+          "vector": "led/working.svg",
+          "animation": "led/working.apng",
+          "animatedPixels": 64,
+          "still": "led/working.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/working.svg",
+          "animation": "head/working.apng",
+          "animatedPixels": 112,
+          "still": "head/working.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/working.svg",
+          "animation": "scene/working.apng",
+          "animatedPixels": 192,
+          "still": "scene/working.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "waiting-tool",
+      "ru": "Ждёт скрипт",
+      "en": "Waiting for a tool",
+      "group": "status",
+      "still": 2,
+      "note": "Команда ещё выполняется. Можно откинуться и посмотреть на часы.",
+      "assets": {
+        "led": {
+          "vector": "led/waiting-tool.svg",
+          "animation": "led/waiting-tool.apng",
+          "animatedPixels": 64,
+          "still": "led/waiting-tool.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/waiting-tool.svg",
+          "animation": "head/waiting-tool.apng",
+          "animatedPixels": 112,
+          "still": "head/waiting-tool.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/waiting-tool.svg",
+          "animation": "scene/waiting-tool.apng",
+          "animatedPixels": 192,
+          "still": "scene/waiting-tool.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "question",
+      "ru": "Есть вопрос",
+      "en": "Question",
+      "group": "status",
+      "still": 3.4,
+      "note": "Появился вопрос. Сам по себе он ничего не говорит о ходе работы.",
+      "assets": {
+        "led": {
+          "vector": "led/question.svg",
+          "animation": "led/question.apng",
+          "animatedPixels": 64,
+          "still": "led/question.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/question.svg",
+          "animation": "head/question.apng",
+          "animatedPixels": 112,
+          "still": "head/question.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/question.svg",
+          "animation": "scene/question.apng",
+          "animatedPixels": 192,
+          "still": "scene/question.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "question-while-working",
+      "ru": "Спрашивает на ходу",
+      "en": "Question while working",
+      "group": "status",
+      "still": 3.4,
+      "note": "Вопрос уже задан. Шестерёнка вращается, руки продолжают печатать.",
+      "assets": {
+        "led": {
+          "vector": "led/question-while-working.svg",
+          "animation": "led/question-while-working.apng",
+          "animatedPixels": 64,
+          "still": "led/question-while-working.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/question-while-working.svg",
+          "animation": "head/question-while-working.apng",
+          "animatedPixels": 112,
+          "still": "head/question-while-working.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/question-while-working.svg",
+          "animation": "scene/question-while-working.apng",
+          "animatedPixels": 192,
+          "still": "scene/question-while-working.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "needs-human",
+      "ru": "Ждёт человека",
+      "en": "Waiting for a person",
+      "group": "status",
+      "still": 2,
+      "note": "Нужен ответ или подтверждение. Руки убраны с клавиатуры, ухо развёрнуто.",
+      "assets": {
+        "led": {
+          "vector": "led/needs-human.svg",
+          "animation": "led/needs-human.apng",
+          "animatedPixels": 64,
+          "still": "led/needs-human.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/needs-human.svg",
+          "animation": "head/needs-human.apng",
+          "animatedPixels": 112,
+          "still": "head/needs-human.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/needs-human.svg",
+          "animation": "scene/needs-human.apng",
+          "animatedPixels": 192,
+          "still": "scene/needs-human.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "finished",
+      "ru": "Готово, твоя очередь",
+      "en": "Finished / human turn",
+      "group": "status",
+      "still": 2.4,
+      "note": "Показывает результат. Передачу управления подтверждает приложение.",
+      "assets": {
+        "led": {
+          "vector": "led/finished.svg",
+          "animation": "led/finished.apng",
+          "animatedPixels": 64,
+          "still": "led/finished.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/finished.svg",
+          "animation": "head/finished.apng",
+          "animatedPixels": 112,
+          "still": "head/finished.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/finished.svg",
+          "animation": "scene/finished.apng",
+          "animatedPixels": 192,
+          "still": "scene/finished.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "blocked",
+      "ru": "Заблокирован",
+      "en": "Blocked",
+      "group": "status",
+      "still": 2.3,
+      "note": "Пока препятствие не снято, работа не может продолжаться.",
+      "assets": {
+        "led": {
+          "vector": "led/blocked.svg",
+          "animation": "led/blocked.apng",
+          "animatedPixels": 64,
+          "still": "led/blocked.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/blocked.svg",
+          "animation": "head/blocked.apng",
+          "animatedPixels": 112,
+          "still": "head/blocked.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/blocked.svg",
+          "animation": "scene/blocked.apng",
+          "animatedPixels": 192,
+          "still": "scene/blocked.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "error",
+      "ru": "Ошибка",
+      "en": "Error",
+      "group": "status",
+      "still": 1.2,
+      "note": "Для реальной ошибки. Не путать с недовольством робота.",
+      "assets": {
+        "led": {
+          "vector": "led/error.svg",
+          "animation": "led/error.apng",
+          "animatedPixels": 64,
+          "still": "led/error.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/error.svg",
+          "animation": "head/error.apng",
+          "animatedPixels": 112,
+          "still": "head/error.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/error.svg",
+          "animation": "scene/error.apng",
+          "animatedPixels": 192,
+          "still": "scene/error.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "listen",
+      "ru": "Слушает",
+      "en": "Listening",
+      "group": "task",
+      "still": 2,
+      "note": "Повернулся к собеседнику, ловит звук.",
+      "assets": {
+        "led": {
+          "vector": "led/listen.svg",
+          "animation": "led/listen.apng",
+          "animatedPixels": 64,
+          "still": "led/listen.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/listen.svg",
+          "animation": "head/listen.apng",
+          "animatedPixels": 112,
+          "still": "head/listen.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/listen.svg",
+          "animation": "scene/listen.apng",
+          "animatedPixels": 192,
+          "still": "scene/listen.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "thinking",
+      "ru": "Думает",
+      "en": "Thinking",
+      "group": "task",
+      "still": 2.6,
+      "note": "Руки перед лицом. Смотрит вверх, ненадолго замирает.",
+      "assets": {
+        "led": {
+          "vector": "led/thinking.svg",
+          "animation": "led/thinking.apng",
+          "animatedPixels": 64,
+          "still": "led/thinking.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/thinking.svg",
+          "animation": "head/thinking.apng",
+          "animatedPixels": 112,
+          "still": "head/thinking.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/thinking.svg",
+          "animation": "scene/thinking.apng",
+          "animatedPixels": 192,
+          "still": "scene/thinking.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "scanning",
+      "ru": "Ищет",
+      "en": "Scanning",
+      "group": "task",
+      "still": 1.8,
+      "note": "Просматривает область через лупу.",
+      "assets": {
+        "led": {
+          "vector": "led/scanning.svg",
+          "animation": "led/scanning.apng",
+          "animatedPixels": 64,
+          "still": "led/scanning.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/scanning.svg",
+          "animation": "head/scanning.apng",
+          "animatedPixels": 112,
+          "still": "head/scanning.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/scanning.svg",
+          "animation": "scene/scanning.apng",
+          "animatedPixels": 192,
+          "still": "scene/scanning.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "compare",
+      "ru": "Сравнивает",
+      "en": "Comparing",
+      "group": "task",
+      "still": 2.3,
+      "note": "Переводит взгляд с одного варианта на другой.",
+      "assets": {
+        "led": {
+          "vector": "led/compare.svg",
+          "animation": "led/compare.apng",
+          "animatedPixels": 64,
+          "still": "led/compare.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/compare.svg",
+          "animation": "head/compare.apng",
+          "animatedPixels": 112,
+          "still": "head/compare.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/compare.svg",
+          "animation": "scene/compare.apng",
+          "animatedPixels": 192,
+          "still": "scene/compare.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "verify",
+      "ru": "Проверяет",
+      "en": "Verifying",
+      "group": "task",
+      "still": 2.5,
+      "note": "Сверяет пункты по очереди. Проверка ещё идёт.",
+      "assets": {
+        "led": {
+          "vector": "led/verify.svg",
+          "animation": "led/verify.apng",
+          "animatedPixels": 64,
+          "still": "led/verify.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/verify.svg",
+          "animation": "head/verify.apng",
+          "animatedPixels": 112,
+          "still": "head/verify.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/verify.svg",
+          "animation": "scene/verify.apng",
+          "animatedPixels": 192,
+          "still": "scene/verify.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "idea",
+      "ru": "Придумал",
+      "en": "Eureka",
+      "group": "task",
+      "still": 2.6,
+      "note": "Взгляд оживает, над головой загорается лампочка.",
+      "assets": {
+        "led": {
+          "vector": "led/idea.svg",
+          "animation": "led/idea.apng",
+          "animatedPixels": 64,
+          "still": "led/idea.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/idea.svg",
+          "animation": "head/idea.apng",
+          "animatedPixels": 112,
+          "still": "head/idea.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/idea.svg",
+          "animation": "scene/idea.apng",
+          "animatedPixels": 192,
+          "still": "scene/idea.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "uncertain",
+      "ru": "Не уверен",
+      "en": "Uncertain",
+      "group": "mood",
+      "still": 2,
+      "note": "Одна бровь выше другой. Пожимает плечами.",
+      "assets": {
+        "led": {
+          "vector": "led/uncertain.svg",
+          "animation": "led/uncertain.apng",
+          "animatedPixels": 64,
+          "still": "led/uncertain.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/uncertain.svg",
+          "animation": "head/uncertain.apng",
+          "animatedPixels": 112,
+          "still": "head/uncertain.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/uncertain.svg",
+          "animation": "scene/uncertain.apng",
+          "animatedPixels": 192,
+          "still": "scene/uncertain.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "confused",
+      "ru": "Запутался",
+      "en": "Confused",
+      "group": "mood",
+      "still": 2.3,
+      "note": "Смотрит в разные стороны, пытается распутать мысль.",
+      "assets": {
+        "led": {
+          "vector": "led/confused.svg",
+          "animation": "led/confused.apng",
+          "animatedPixels": 64,
+          "still": "led/confused.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/confused.svg",
+          "animation": "head/confused.apng",
+          "animatedPixels": 112,
+          "still": "head/confused.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/confused.svg",
+          "animation": "scene/confused.apng",
+          "animatedPixels": 192,
+          "still": "scene/confused.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "suspicious",
+      "ru": "Подозревает",
+      "en": "Sceptical",
+      "group": "mood",
+      "still": 1.3,
+      "note": "Прищуривается и косится в сторону.",
+      "assets": {
+        "led": {
+          "vector": "led/suspicious.svg",
+          "animation": "led/suspicious.apng",
+          "animatedPixels": 64,
+          "still": "led/suspicious.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/suspicious.svg",
+          "animation": "head/suspicious.apng",
+          "animatedPixels": 112,
+          "still": "head/suspicious.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/suspicious.svg",
+          "animation": "scene/suspicious.apng",
+          "animatedPixels": 192,
+          "still": "scene/suspicious.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "curious",
+      "ru": "Заинтересовался",
+      "en": "Curious",
+      "group": "mood",
+      "still": 2,
+      "note": "Наклоняется поближе, один глаз чуть больше.",
+      "assets": {
+        "led": {
+          "vector": "led/curious.svg",
+          "animation": "led/curious.apng",
+          "animatedPixels": 64,
+          "still": "led/curious.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/curious.svg",
+          "animation": "head/curious.apng",
+          "animatedPixels": 112,
+          "still": "head/curious.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/curious.svg",
+          "animation": "scene/curious.apng",
+          "animatedPixels": 192,
+          "still": "scene/curious.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "surprised",
+      "ru": "Удивлён",
+      "en": "Surprised",
+      "group": "mood",
+      "still": 1.8,
+      "note": "Вздрогнул, распахнул глаза и округлил рот.",
+      "assets": {
+        "led": {
+          "vector": "led/surprised.svg",
+          "animation": "led/surprised.apng",
+          "animatedPixels": 64,
+          "still": "led/surprised.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/surprised.svg",
+          "animation": "head/surprised.apng",
+          "animatedPixels": 112,
+          "still": "head/surprised.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/surprised.svg",
+          "animation": "scene/surprised.apng",
+          "animatedPixels": 192,
+          "still": "scene/surprised.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "delighted",
+      "ru": "Радуется",
+      "en": "Delighted",
+      "group": "mood",
+      "still": 2,
+      "note": "Вскидывает руки. Конфетти на минутку оживляют рабочий стол.",
+      "assets": {
+        "led": {
+          "vector": "led/delighted.svg",
+          "animation": "led/delighted.apng",
+          "animatedPixels": 64,
+          "still": "led/delighted.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/delighted.svg",
+          "animation": "head/delighted.apng",
+          "animatedPixels": 112,
+          "still": "head/delighted.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/delighted.svg",
+          "animation": "scene/delighted.apng",
+          "animatedPixels": 192,
+          "still": "scene/delighted.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "excited",
+      "ru": "В восторге",
+      "en": "Excited",
+      "group": "mood",
+      "still": 2.4,
+      "note": "Прыгает от нетерпения, в глазах звёзды.",
+      "assets": {
+        "led": {
+          "vector": "led/excited.svg",
+          "animation": "led/excited.apng",
+          "animatedPixels": 64,
+          "still": "led/excited.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/excited.svg",
+          "animation": "head/excited.apng",
+          "animatedPixels": 112,
+          "still": "head/excited.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/excited.svg",
+          "animation": "scene/excited.apng",
+          "animatedPixels": 192,
+          "still": "scene/excited.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "amused",
+      "ru": "Хихикает",
+      "en": "Chuckling",
+      "group": "mood",
+      "still": 2.4,
+      "note": "Прикрывает улыбку ладонью, плечи вздрагивают.",
+      "assets": {
+        "led": {
+          "vector": "led/amused.svg",
+          "animation": "led/amused.apng",
+          "animatedPixels": 64,
+          "still": "led/amused.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/amused.svg",
+          "animation": "head/amused.apng",
+          "animatedPixels": 112,
+          "still": "head/amused.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/amused.svg",
+          "animation": "scene/amused.apng",
+          "animatedPixels": 192,
+          "still": "scene/amused.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "wink",
+      "ru": "Подмигивает",
+      "en": "Winking",
+      "group": "mood",
+      "still": 2.3,
+      "note": "Уголок улыбки ползёт вверх.",
+      "assets": {
+        "led": {
+          "vector": "led/wink.svg",
+          "animation": "led/wink.apng",
+          "animatedPixels": 64,
+          "still": "led/wink.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/wink.svg",
+          "animation": "head/wink.apng",
+          "animatedPixels": 112,
+          "still": "head/wink.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/wink.svg",
+          "animation": "scene/wink.apng",
+          "animatedPixels": 192,
+          "still": "scene/wink.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "shy",
+      "ru": "Смущается",
+      "en": "Shy",
+      "group": "mood",
+      "still": 2.5,
+      "note": "Отводит взгляд, краснеет и сводит кончики пальцев.",
+      "assets": {
+        "led": {
+          "vector": "led/shy.svg",
+          "animation": "led/shy.apng",
+          "animatedPixels": 64,
+          "still": "led/shy.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/shy.svg",
+          "animation": "head/shy.apng",
+          "animatedPixels": 112,
+          "still": "head/shy.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/shy.svg",
+          "animation": "scene/shy.apng",
+          "animatedPixels": 192,
+          "still": "scene/shy.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "love",
+      "ru": "Влюблён",
+      "en": "Adoring",
+      "group": "mood",
+      "still": 2,
+      "note": "Два маленьких сердечка бьются в разном ритме.",
+      "assets": {
+        "led": {
+          "vector": "led/love.svg",
+          "animation": "led/love.apng",
+          "animatedPixels": 64,
+          "still": "led/love.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/love.svg",
+          "animation": "head/love.apng",
+          "animatedPixels": 112,
+          "still": "head/love.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/love.svg",
+          "animation": "scene/love.apng",
+          "animatedPixels": 192,
+          "still": "scene/love.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "sad",
+      "ru": "Грустит",
+      "en": "Crying",
+      "group": "mood",
+      "still": 2.2,
+      "note": "По стеклу катится капля.",
+      "assets": {
+        "led": {
+          "vector": "led/sad.svg",
+          "animation": "led/sad.apng",
+          "animatedPixels": 64,
+          "still": "led/sad.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/sad.svg",
+          "animation": "head/sad.apng",
+          "animatedPixels": 112,
+          "still": "head/sad.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/sad.svg",
+          "animation": "scene/sad.apng",
+          "animatedPixels": 192,
+          "still": "scene/sad.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "dizzy",
+      "ru": "Голова кругом",
+      "en": "Dizzy",
+      "group": "mood",
+      "still": 2,
+      "note": "Спирали в глазах, пытается удержать равновесие.",
+      "assets": {
+        "led": {
+          "vector": "led/dizzy.svg",
+          "animation": "led/dizzy.apng",
+          "animatedPixels": 64,
+          "still": "led/dizzy.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/dizzy.svg",
+          "animation": "head/dizzy.apng",
+          "animatedPixels": 112,
+          "still": "head/dizzy.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/dizzy.svg",
+          "animation": "scene/dizzy.apng",
+          "animatedPixels": 192,
+          "still": "scene/dizzy.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "oops",
+      "ru": "Упс",
+      "en": "Oops",
+      "group": "mood",
+      "still": 2.2,
+      "note": "Заметил промах и прикрыл рот.",
+      "assets": {
+        "led": {
+          "vector": "led/oops.svg",
+          "animation": "led/oops.apng",
+          "animatedPixels": 64,
+          "still": "led/oops.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/oops.svg",
+          "animation": "head/oops.apng",
+          "animatedPixels": 112,
+          "still": "head/oops.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/oops.svg",
+          "animation": "scene/oops.apng",
+          "animatedPixels": 192,
+          "still": "scene/oops.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "frustrated",
+      "ru": "Ну вот опять",
+      "en": "Facepalm",
+      "group": "mood",
+      "still": 2.2,
+      "note": "Ладонь на лоб, вздох. Не означает ошибку приложения.",
+      "assets": {
+        "led": {
+          "vector": "led/frustrated.svg",
+          "animation": "led/frustrated.apng",
+          "animatedPixels": 64,
+          "still": "led/frustrated.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/frustrated.svg",
+          "animation": "head/frustrated.apng",
+          "animatedPixels": 112,
+          "still": "head/frustrated.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/frustrated.svg",
+          "animation": "scene/frustrated.apng",
+          "animatedPixels": 192,
+          "still": "scene/frustrated.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "angry",
+      "ru": "Пинает стол",
+      "en": "Angry / desk kick",
+      "group": "mood",
+      "still": 2.125,
+      "note": "Пламя в глазах и пар из ушей. Под ударом стол с компьютером.",
+      "assets": {
+        "led": {
+          "vector": "led/angry.svg",
+          "animation": "led/angry.apng",
+          "animatedPixels": 64,
+          "still": "led/angry.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/angry.svg",
+          "animation": "head/angry.apng",
+          "animatedPixels": 112,
+          "still": "head/angry.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/angry.svg",
+          "animation": "scene/angry.apng",
+          "animatedPixels": 192,
+          "still": "scene/angry.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "kick-pc",
+      "ru": "Досталось системнику",
+      "en": "Kicking the tower",
+      "group": "mood",
+      "still": 2.125,
+      "note": "Запасная комическая сцена. Пинок приходится по корпусу компьютера.",
+      "assets": {
+        "led": {
+          "vector": "led/kick-pc.svg",
+          "animation": "led/kick-pc.apng",
+          "animatedPixels": 64,
+          "still": "led/kick-pc.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/kick-pc.svg",
+          "animation": "head/kick-pc.apng",
+          "animatedPixels": 112,
+          "still": "head/kick-pc.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/kick-pc.svg",
+          "animation": "scene/kick-pc.apng",
+          "animatedPixels": 192,
+          "still": "scene/kick-pc.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "hello",
+      "ru": "Привет",
+      "en": "Hello",
+      "group": "social",
+      "still": 2,
+      "note": "Машет раскрытой ладонью.",
+      "assets": {
+        "led": {
+          "vector": "led/hello.svg",
+          "animation": "led/hello.apng",
+          "animatedPixels": 64,
+          "still": "led/hello.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/hello.svg",
+          "animation": "head/hello.apng",
+          "animatedPixels": 112,
+          "still": "head/hello.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/hello.svg",
+          "animation": "scene/hello.apng",
+          "animatedPixels": 192,
+          "still": "scene/hello.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "thanks",
+      "ru": "Спасибо",
+      "en": "Thanks",
+      "group": "social",
+      "still": 2,
+      "note": "Рука на груди и небольшой поклон.",
+      "assets": {
+        "led": {
+          "vector": "led/thanks.svg",
+          "animation": "led/thanks.apng",
+          "animatedPixels": 64,
+          "still": "led/thanks.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/thanks.svg",
+          "animation": "head/thanks.apng",
+          "animatedPixels": 112,
+          "still": "head/thanks.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/thanks.svg",
+          "animation": "scene/thanks.apng",
+          "animatedPixels": 192,
+          "still": "scene/thanks.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "sleeping",
+      "ru": "Спит",
+      "en": "Sleeping",
+      "group": "idle",
+      "still": 2.6,
+      "note": "Пузырёк медленно раздувается. Сон сам по себе не отключает ИИ.",
+      "assets": {
+        "led": {
+          "vector": "led/sleeping.svg",
+          "animation": "led/sleeping.apng",
+          "animatedPixels": 64,
+          "still": "led/sleeping.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/sleeping.svg",
+          "animation": "head/sleeping.apng",
+          "animatedPixels": 112,
+          "still": "head/sleeping.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/sleeping.svg",
+          "animation": "scene/sleeping.apng",
+          "animatedPixels": 192,
+          "still": "scene/sleeping.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "coffee",
+      "ru": "Кофе",
+      "en": "Coffee",
+      "group": "idle",
+      "still": 2.6,
+      "note": "Подносит тёплую чашку к улыбке.",
+      "assets": {
+        "led": {
+          "vector": "led/coffee.svg",
+          "animation": "led/coffee.apng",
+          "animatedPixels": 64,
+          "still": "led/coffee.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/coffee.svg",
+          "animation": "head/coffee.apng",
+          "animatedPixels": 112,
+          "still": "head/coffee.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/coffee.svg",
+          "animation": "scene/coffee.apng",
+          "animatedPixels": 192,
+          "still": "scene/coffee.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "reading",
+      "ru": "Читает",
+      "en": "Reading",
+      "group": "idle",
+      "still": 2.5,
+      "note": "Глаза следуют за строчкой, страницы шелестят.",
+      "assets": {
+        "led": {
+          "vector": "led/reading.svg",
+          "animation": "led/reading.apng",
+          "animatedPixels": 64,
+          "still": "led/reading.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/reading.svg",
+          "animation": "head/reading.apng",
+          "animatedPixels": 112,
+          "still": "head/reading.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/reading.svg",
+          "animation": "scene/reading.apng",
+          "animatedPixels": 192,
+          "still": "scene/reading.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "dumbbells",
+      "ru": "С гантелями",
+      "en": "Lifting weights",
+      "group": "idle",
+      "still": 1.5,
+      "note": "Попеременно поднимает гантели.",
+      "assets": {
+        "led": {
+          "vector": "led/dumbbells.svg",
+          "animation": "led/dumbbells.apng",
+          "animatedPixels": 64,
+          "still": "led/dumbbells.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/dumbbells.svg",
+          "animation": "head/dumbbells.apng",
+          "animatedPixels": 112,
+          "still": "head/dumbbells.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/dumbbells.svg",
+          "animation": "scene/dumbbells.apng",
+          "animatedPixels": 192,
+          "still": "scene/dumbbells.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "treadmill",
+      "ru": "Бежит",
+      "en": "Treadmill",
+      "group": "idle",
+      "still": 1.2,
+      "note": "Ноги и руки работают в противофазе. Дорожка движется под ногами.",
+      "assets": {
+        "led": {
+          "vector": "led/treadmill.svg",
+          "animation": "led/treadmill.apng",
+          "animatedPixels": 64,
+          "still": "led/treadmill.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/treadmill.svg",
+          "animation": "head/treadmill.apng",
+          "animatedPixels": 112,
+          "still": "head/treadmill.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/treadmill.svg",
+          "animation": "scene/treadmill.apng",
+          "animatedPixels": 192,
+          "still": "scene/treadmill.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "stretch",
+      "ru": "Потягивается",
+      "en": "Stretching",
+      "group": "idle",
+      "still": 2.8,
+      "note": "Тянется вверх и вбок, затем расслабляет плечи.",
+      "assets": {
+        "led": {
+          "vector": "led/stretch.svg",
+          "animation": "led/stretch.apng",
+          "animatedPixels": 64,
+          "still": "led/stretch.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/stretch.svg",
+          "animation": "head/stretch.apng",
+          "animatedPixels": 112,
+          "still": "head/stretch.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/stretch.svg",
+          "animation": "scene/stretch.apng",
+          "animatedPixels": 192,
+          "still": "scene/stretch.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "chair-ride",
+      "ru": "Катается на кресле",
+      "en": "Chair ride",
+      "group": "idle",
+      "still": 2.3,
+      "note": "Отталкивается ногами и прокатывается на колёсиках.",
+      "assets": {
+        "led": {
+          "vector": "led/chair-ride.svg",
+          "animation": "led/chair-ride.apng",
+          "animatedPixels": 64,
+          "still": "led/chair-ride.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/chair-ride.svg",
+          "animation": "head/chair-ride.apng",
+          "animatedPixels": 112,
+          "still": "head/chair-ride.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/chair-ride.svg",
+          "animation": "scene/chair-ride.apng",
+          "animatedPixels": 192,
+          "still": "scene/chair-ride.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "energised",
+      "ru": "Полный заряд",
+      "en": "Charged",
+      "group": "special",
+      "still": 3.9,
+      "note": "Батарейка наполняется, робот показывает большой палец.",
+      "assets": {
+        "led": {
+          "vector": "led/energised.svg",
+          "animation": "led/energised.apng",
+          "animatedPixels": 64,
+          "still": "led/energised.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/energised.svg",
+          "animation": "head/energised.apng",
+          "animatedPixels": 112,
+          "still": "head/energised.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/energised.svg",
+          "animation": "scene/energised.apng",
+          "animatedPixels": 192,
+          "still": "scene/energised.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "low-energy",
+      "ru": "Сил маловато",
+      "en": "Low energy",
+      "group": "special",
+      "still": 1.4,
+      "note": "Поникает, индикатор еле тлеет.",
+      "assets": {
+        "led": {
+          "vector": "led/low-energy.svg",
+          "animation": "led/low-energy.apng",
+          "animatedPixels": 64,
+          "still": "led/low-energy.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/low-energy.svg",
+          "animation": "head/low-energy.apng",
+          "animatedPixels": 112,
+          "still": "head/low-energy.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/low-energy.svg",
+          "animation": "scene/low-energy.apng",
+          "animatedPixels": 192,
+          "still": "scene/low-energy.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "overheated",
+      "ru": "Перегрелся",
+      "en": "Overheated",
+      "group": "special",
+      "still": 3.3,
+      "note": "Машет рукой, пытается охладиться.",
+      "assets": {
+        "led": {
+          "vector": "led/overheated.svg",
+          "animation": "led/overheated.apng",
+          "animatedPixels": 64,
+          "still": "led/overheated.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/overheated.svg",
+          "animation": "head/overheated.apng",
+          "animatedPixels": 112,
+          "still": "head/overheated.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/overheated.svg",
+          "animation": "scene/overheated.apng",
+          "animatedPixels": 192,
+          "still": "scene/overheated.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "frozen",
+      "ru": "Замёрз",
+      "en": "Frozen",
+      "group": "special",
+      "still": 2.4,
+      "note": "Зубы стучат. Обнимает себя за плечи.",
+      "assets": {
+        "led": {
+          "vector": "led/frozen.svg",
+          "animation": "led/frozen.apng",
+          "animatedPixels": 64,
+          "still": "led/frozen.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/frozen.svg",
+          "animation": "head/frozen.apng",
+          "animatedPixels": 112,
+          "still": "head/frozen.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/frozen.svg",
+          "animation": "scene/frozen.apng",
+          "animatedPixels": 192,
+          "still": "scene/frozen.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "repair",
+      "ru": "Ремонт",
+      "en": "Repair",
+      "group": "special",
+      "still": 2,
+      "note": "Достаёт ключ и отвёртку.",
+      "assets": {
+        "led": {
+          "vector": "led/repair.svg",
+          "animation": "led/repair.apng",
+          "animatedPixels": 64,
+          "still": "led/repair.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/repair.svg",
+          "animation": "head/repair.apng",
+          "animatedPixels": 112,
+          "still": "head/repair.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/repair.svg",
+          "animation": "scene/repair.apng",
+          "animatedPixels": 192,
+          "still": "scene/repair.png",
+          "stillPixels": 512
+        }
+      }
+    },
+    {
+      "id": "electric",
+      "ru": "Искрит",
+      "en": "Electric",
+      "group": "special",
+      "still": 1.8,
+      "note": "Короткие разряды и улыбка на пределе.",
+      "assets": {
+        "led": {
+          "vector": "led/electric.svg",
+          "animation": "led/electric.apng",
+          "animatedPixels": 64,
+          "still": "led/electric.png",
+          "stillPixels": 512
+        },
+        "head": {
+          "vector": "head/electric.svg",
+          "animation": "head/electric.apng",
+          "animatedPixels": 112,
+          "still": "head/electric.png",
+          "stillPixels": 512
+        },
+        "scene": {
+          "vector": "scene/electric.svg",
+          "animation": "scene/electric.apng",
+          "animatedPixels": 192,
+          "still": "scene/electric.png",
+          "stillPixels": 512
+        }
+      }
+    }
+  ]
+}

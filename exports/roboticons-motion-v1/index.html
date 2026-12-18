@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roboticons · 48 состояний</title>
+<link rel="icon" href="head/working.png">
+<link rel="stylesheet" href="source/gallery.css">
+<header>
+  <div class="brand"><img src="led/ready.png" width="38" alt="">Roboticons <span>01</span></div>
+  <nav aria-label="Режим просмотра"><button id="solo" class="on">Просмотр</button><button id="grid">Вся таблица</button></nav>
+  <button id="theme" title="Переключить фон">Тёмный фон</button>
+</header>
+<main>
+<section id="focus">
+ <div class="top">
+  <div><div class="kicker" id="kicker"></div><h1 id="name"></h1></div>
+  <div class="arrows"><button id="prev" title="Назад (←)" aria-label="Предыдущая">←</button><button id="next" title="Вперёд (→)" aria-label="Следующая">→</button></div>
+ </div>
+ <div class="artpad">
+  <div id="hero"></div>
+  <div id="formats"></div>
+ </div>
+ <div class="transport">
+  <button id="toggle" aria-label="Воспроизведение или пауза" title="Пробел"></button>
+  <input id="seek" aria-label="Кадр" type="range" min="0" max="6" step=".001" value="0">
+  <output id="time">0.00</output>
+  <select id="speed" aria-label="Скорость"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option></select>
+ </div>
+ <p id="note"></p>
+ <div class="real">
+  <div><span class="kicker">Вкладка</span><small>4 / 8 / 16 мм*</small></div>
+  <div id="real"></div>
+ </div>
+ <footer><span id="file"></span><div id="links"></div></footer>
+</section>
+<aside>
+ <div class="finder"><input id="search" type="search" placeholder="Найти по названию" aria-label="Поиск"><select id="category" aria-label="Раздел"><option value="">Все разделы</option></select></div>
+ <div id="results"></div>
+ <div id="list"></div>
+</aside>
+</main>
+<div class="fineprint">* Физический размер зависит от экрана и масштаба браузера. <span>← → выбор · Пробел пауза</span> <a href="COVERAGE.md">Таблица в Markdown</a></div>
+<script src="source/states.js"></script>
+<script src="source/art.js"></script>
+<script src="source/gallery.js"></script>
+</html>

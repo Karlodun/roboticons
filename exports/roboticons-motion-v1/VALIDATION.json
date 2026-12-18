@@ -1,0 +1,2554 @@
+{
+  "states": 48,
+  "vectors": 144,
+  "animatedPngs": 144,
+  "staticPngs": 144,
+  "durationSeconds": 6,
+  "sampleRate": 24,
+  "decodedFrames": 16799,
+  "sourceEndpointCheck": "Poses at 0 and 6 seconds rendered identically for each icon.",
+  "boundsCheck": "No sampled alpha above 4 on the outer pixel ring.",
+  "workingSceneCheck": "Desk base and monitor sample regions remained fixed.",
+  "gallery": {
+    "initial": "Работает",
+    "ctrl": {
+      "check": true,
+      "nxt": "waiting-tool",
+      "fmt": "led",
+      "t": [
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375
+      ],
+      "rate": 0.5,
+      "n": 7,
+      "dark": true
+    },
+    "motion": {
+      "count": 144,
+      "errors": [],
+      "rows": 48,
+      "images": 144
+    },
+    "filter": {
+      "id": "angry",
+      "format": "scene",
+      "table": false,
+      "result": 1
+    },
+    "mobile": {
+      "scroll": 363,
+      "width": 393
+    },
+    "reduce": {
+      "playing": false,
+      "position": 2.125,
+      "id": "angry"
+    }
+  },
+  "portable": {
+    "initial": "Работает",
+    "downloads": [
+      [
+        "roboticons-scene-working-animated.svg",
+        "data:image/svg+xml;c"
+      ],
+      [
+        "roboticons-scene-working-still.svg",
+        "data:image/svg+xml;c"
+      ]
+    ],
+    "ctrl": {
+      "check": true,
+      "nxt": "waiting-tool",
+      "fmt": "led",
+      "t": [
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375,
+        2.375
+      ],
+      "rate": 0.5,
+      "n": 7,
+      "dark": true
+    },
+    "motion": {
+      "count": 144,
+      "errors": [],
+      "rows": 48,
+      "images": 144
+    },
+    "filter": {
+      "id": "angry",
+      "format": "scene",
+      "table": false,
+      "result": 1
+    },
+    "mobile": {
+      "scroll": 363,
+      "width": 393
+    },
+    "reduce": {
+      "playing": false,
+      "position": 2.125,
+      "id": "angry"
+    }
+  },
+  "animationResults": [
+    {
+      "key": "scene/amused",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2913353,
+      "bounds": [
+        34,
+        16,
+        157,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1b8a6549b5fafc01dd3e123c24c467d3d1d2302066fea5e5bf98b71f6b68c2f3",
+      "uniqueDecoded": 40,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/angry",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2717043,
+      "bounds": [
+        6,
+        30,
+        184,
+        175
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "4cbce3461b236ef40f4763f6638a0cf4a070e7e235d0453ab7a60fbfd5904cd5",
+      "uniqueDecoded": 132,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/blocked",
+      "width": 192,
+      "frames": 73,
+      "bytes": 159567,
+      "bounds": [
+        17,
+        16,
+        174,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3d46e234f46a5e77a6cc7cc3673147d29004fe33e9126afc529596217eaa9623",
+      "uniqueDecoded": 31,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/chair-ride",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4221589,
+      "bounds": [
+        8,
+        23,
+        182,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "dac6348654a5b2ecf9c6dfa06d5849379e52db0a9c2f8880bdfb75197d63ce8a",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/coffee",
+      "width": 192,
+      "frames": 144,
+      "bytes": 892067,
+      "bounds": [
+        6,
+        19,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "fae337605b43d03ae198b759569ff03967c537db98e71b6a194b22bd42521c14",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/compare",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2610649,
+      "bounds": [
+        6,
+        16,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c60f5eb3abdbd8e3f4d11e6b1a96ae07de99ae6cfdfab05b7bdb447a94da5cec",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/confused",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3406038,
+      "bounds": [
+        22,
+        15,
+        176,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "09271e7c3a8720f1c4616b48d4fb900f9d495ca8300e89aa04281277fdbaef8d",
+      "uniqueDecoded": 143,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/curious",
+      "width": 192,
+      "frames": 92,
+      "bytes": 785544,
+      "bounds": [
+        34,
+        5,
+        165,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d87479b10a2049f4afe60dfb5b13527607f802085d178cb51d6c5fadf72c9197",
+      "uniqueDecoded": 91,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/delighted",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3339252,
+      "bounds": [
+        6,
+        12,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "bce015d1a9f43961da3dc963487760e699ea6bf729172c58488890b4d8ab032c",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/disconnected",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3095844,
+      "bounds": [
+        6,
+        14,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1a0a1d2e019072f51a90e76c820fb6b830b085938a813f5367091d19d3a69c3a",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/dizzy",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4432448,
+      "bounds": [
+        22,
+        15,
+        162,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "df099016ed1ffba9d49c32294fd17b574fa8ea9eaa36d3b6679f15368844b0d5",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/dumbbells",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2820866,
+      "bounds": [
+        10,
+        21,
+        181,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "f435b1075116053d8615f213915fecce00403a77b29ec679499ee2df6b928174",
+      "uniqueDecoded": 37,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/electric",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3553661,
+      "bounds": [
+        8,
+        19,
+        188,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "15d99f0822f721ba80d2c9394df6d5b62df26ee2954110ec9aabda1033007e23",
+      "uniqueDecoded": 136,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/energised",
+      "width": 192,
+      "frames": 144,
+      "bytes": 1110029,
+      "bounds": [
+        34,
+        13,
+        170,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "53ef1560f7228f48c72a017b7e4f2868e14adfccd5f35a7a150052998f36d31b",
+      "uniqueDecoded": 122,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/error",
+      "width": 192,
+      "frames": 105,
+      "bytes": 260559,
+      "bounds": [
+        6,
+        19,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "e4ada5138c08294393aa9c2eb08d43224c94ad77613d8e6c856fe6ff0e928a1b",
+      "uniqueDecoded": 52,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/excited",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3378558,
+      "bounds": [
+        9,
+        2,
+        188,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "e4cbed3f3bcd9b4a0c7161a019a1ae6564d66aa5efd6097799981678c21bf1de",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/finished",
+      "width": 192,
+      "frames": 144,
+      "bytes": 934051,
+      "bounds": [
+        6,
+        19,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "4358a1eba4f97a625b5055a37a4baa69fb39594a2419d5be0f9b921cb8e46f6c",
+      "uniqueDecoded": 143,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/frozen",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2892857,
+      "bounds": [
+        32,
+        16,
+        159,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3e69fd00ebbdd4f5a526178b015de3d1abe2165b5907a40233659db60e8c2a81",
+      "uniqueDecoded": 34,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/frustrated",
+      "width": 192,
+      "frames": 144,
+      "bytes": 1121701,
+      "bounds": [
+        6,
+        15,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d2cea3c52ec1e07b1d4948711e089089e51ff65649922517f52d8a4289dc9b73",
+      "uniqueDecoded": 137,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/hello",
+      "width": 192,
+      "frames": 144,
+      "bytes": 854436,
+      "bounds": [
+        34,
+        13,
+        179,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "b448f05cedb9ae2516071d893d6b49e69310fb7691e8c56584e0148122b666d0",
+      "uniqueDecoded": 118,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/idea",
+      "width": 192,
+      "frames": 115,
+      "bytes": 870624,
+      "bounds": [
+        6,
+        9,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "5ea4dda8408d47289c603264ffa911eef4ed355c9aa48647e2bfb569cbd4a99b",
+      "uniqueDecoded": 103,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/kick-pc",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2644003,
+      "bounds": [
+        6,
+        30,
+        185,
+        175
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "fa96c57b17dfffd3ef583ba4aa6d04c20be7aac058691add88b3a7ac22730833",
+      "uniqueDecoded": 132,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/listen",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3652492,
+      "bounds": [
+        22,
+        15,
+        163,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "f60d836484b7d307050d0081d524133667f38e9073c692f043197502d7cd020f",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/love",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2425438,
+      "bounds": [
+        34,
+        16,
+        157,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "80582074bba9e79f6fb13cc5fc871797138f8a15b0564442d98826ff79be5b59",
+      "uniqueDecoded": 58,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/low-energy",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2307786,
+      "bounds": [
+        34,
+        15,
+        157,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "f6483caa582375d23dd285c7c4fc9771863190d87f3683528219626993734a89",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/needs-human",
+      "width": 192,
+      "frames": 126,
+      "bytes": 913866,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "2e39ea532eea9b0ada882370e31a6c16ca5741206f2af81ff316958382c0d998",
+      "uniqueDecoded": 126,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/oops",
+      "width": 192,
+      "frames": 52,
+      "bytes": 792872,
+      "bounds": [
+        34,
+        15,
+        161,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "2a6dc5784be44ea21ba754616bb900e84fba0b64fd86b8029eb2645e76587ca9",
+      "uniqueDecoded": 49,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/overheated",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4445078,
+      "bounds": [
+        22,
+        16,
+        183,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "f34cbda1e8f00b108f2f61738994b088e0fe7e4c08df6978900a2daab5f06ef8",
+      "uniqueDecoded": 99,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/question-while-working",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4772640,
+      "bounds": [
+        5,
+        18,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1334e3bd0a20f4a479b751a3af9e9d3c1e2b70514576d915543cdfef4837d63d",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/question",
+      "width": 192,
+      "frames": 126,
+      "bytes": 2034414,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8d7da032a4f0f4ea4455ff5ae3bba54d8540f5b6be4d3f3aa34b67a2ba36cf5e",
+      "uniqueDecoded": 126,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/reading",
+      "width": 192,
+      "frames": 123,
+      "bytes": 338631,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3bb73c79d08e71a68c524f5fc850effe72a3fffca8749cb35b00997bccf6e167",
+      "uniqueDecoded": 120,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/ready",
+      "width": 192,
+      "frames": 144,
+      "bytes": 1752366,
+      "bounds": [
+        30,
+        16,
+        167,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "860c296da8eb05bcda366c8a6c4258da8daf4fe6dbdc051050b7f47038273925",
+      "uniqueDecoded": 126,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/repair",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3319595,
+      "bounds": [
+        16,
+        16,
+        174,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c5387ba2f8f6b5c60d0408b5179566ee23edf8308194589a370345b65cca721e",
+      "uniqueDecoded": 141,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/sad",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2048413,
+      "bounds": [
+        34,
+        16,
+        157,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "7acd6131f2427c8f94919bd4ae3cf5ee74985e4448389db8edf62d121f7850c0",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/scanning",
+      "width": 192,
+      "frames": 144,
+      "bytes": 1532093,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "5f8bbe9dc75267e8115e14cf6a0656d2fabc7c7332542b32ec6d694ab457f65b",
+      "uniqueDecoded": 72,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/shy",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2421112,
+      "bounds": [
+        34,
+        14,
+        157,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ba994d1c06391ced4ea8f2e3ea84b80777b77a726703c582f518113546ca6487",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/sleeping",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2919565,
+      "bounds": [
+        6,
+        43,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "7d37fc0404f84dd45605639e660f1df648d0ba108c6d25f81f8a9872d0f3ecfb",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/stretch",
+      "width": 192,
+      "frames": 144,
+      "bytes": 552735,
+      "bounds": [
+        7,
+        19,
+        190,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "7f65584dec7d0242a7319ef73f109f91cea4b2abfcedcd0db115ad00d334ef6f",
+      "uniqueDecoded": 108,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/surprised",
+      "width": 192,
+      "frames": 92,
+      "bytes": 988790,
+      "bounds": [
+        9,
+        16,
+        188,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3381614a36475950d84232d6c169076e7d3db3bd68a4040ff977c3fec87b2c61",
+      "uniqueDecoded": 91,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/suspicious",
+      "width": 192,
+      "frames": 45,
+      "bytes": 610131,
+      "bounds": [
+        34,
+        15,
+        165,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8ab9425dce62a46a356b04bf3bb5142eafff84d7fb28a086659ea16bedf39e82",
+      "uniqueDecoded": 44,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/thanks",
+      "width": 192,
+      "frames": 135,
+      "bytes": 2508472,
+      "bounds": [
+        34,
+        15,
+        160,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "143ff508e525e6e16c91f4294f9e8fdcb4bfbe1ceee892bb88a7433c3447dd9e",
+      "uniqueDecoded": 135,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/thinking",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2761890,
+      "bounds": [
+        6,
+        15,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "19ced7a5da5676d4ac9f682d6982c6a89f0f1ca1c7b0519fc8ab942eaada60af",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/treadmill",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4408997,
+      "bounds": [
+        15,
+        12,
+        182,
+        184
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d72fb93c0cddf3c36c75d43f5779b99f024bd5395971ed097b23d3d32b91e99a",
+      "uniqueDecoded": 64,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/uncertain",
+      "width": 192,
+      "frames": 144,
+      "bytes": 3188219,
+      "bounds": [
+        22,
+        14,
+        176,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "943df951474d72e54765ea5974229ea4d5a562f1661fb53d5ee3e33556913446",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/verify",
+      "width": 192,
+      "frames": 144,
+      "bytes": 784516,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9a993db45648f2957418c7405ab1546836da7b17bd38e28dce2c14b857820b76",
+      "uniqueDecoded": 114,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/waiting-tool",
+      "width": 192,
+      "frames": 144,
+      "bytes": 2627460,
+      "bounds": [
+        6,
+        17,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d0a730ca74ad3edfcb7248662957acf3651fb88b89d1bb62dd86986d9efce314",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/wink",
+      "width": 192,
+      "frames": 95,
+      "bytes": 1152728,
+      "bounds": [
+        34,
+        15,
+        179,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "a4f07baf73b8764ae08347c2fb0de4259a152e309e855448ca25687d71d58746",
+      "uniqueDecoded": 67,
+      "durationMs": 6000
+    },
+    {
+      "key": "scene/working",
+      "width": 192,
+      "frames": 144,
+      "bytes": 4253883,
+      "bounds": [
+        5,
+        18,
+        185,
+        179
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9f870a2c293cdb803a42ddc329e610a3b64a51a225dd402afdcce19c7846d637",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/amused",
+      "width": 112,
+      "frames": 144,
+      "bytes": 2025346,
+      "bounds": [
+        3,
+        18,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ff99cdfa49b8eec3e018047dbbc9de7879d37225fb689841f364f9ae3c519686",
+      "uniqueDecoded": 7,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/angry",
+      "width": 112,
+      "frames": 144,
+      "bytes": 1183949,
+      "bounds": [
+        6,
+        21,
+        109,
+        88
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "2beacef5119cc30efbda2373cb56564c86c4080f1a42d8abb29bc703fedb0b67",
+      "uniqueDecoded": 115,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/blocked",
+      "width": 112,
+      "frames": 73,
+      "bytes": 116180,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "608f15e5c7f9a5d4b839b2d25ab78f7704f7c940b4b27cfcd7f3435c0696a5fa",
+      "uniqueDecoded": 31,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/chair-ride",
+      "width": 112,
+      "frames": 144,
+      "bytes": 184345,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "964145710fe196feffecfc96c56f6c1530d5adcb700d37bc9864a82ff1af50b8",
+      "uniqueDecoded": 37,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/coffee",
+      "width": 112,
+      "frames": 144,
+      "bytes": 43508,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "91eb21013e7103c8d3081f5b53b09f3ba9c11988e5282b293e8205d58b319fc7",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/compare",
+      "width": 112,
+      "frames": 93,
+      "bytes": 1065219,
+      "bounds": [
+        3,
+        18,
+        108,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9351b8926cb39d9cb7a48ceb91fbb856316dbc74e136ae641580068d8b4c4f67",
+      "uniqueDecoded": 92,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/confused",
+      "width": 112,
+      "frames": 111,
+      "bytes": 1068983,
+      "bounds": [
+        3,
+        18,
+        108,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "a32f91cc041c730a6220ee6831952cf7081413f9259473b7c68ad21fda679824",
+      "uniqueDecoded": 110,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/curious",
+      "width": 112,
+      "frames": 92,
+      "bytes": 585024,
+      "bounds": [
+        3,
+        9,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "4c25dc3c318424171f56d2627f8d1c18dc1a4c8f8f1ff8ab066c1382d68851bf",
+      "uniqueDecoded": 91,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/delighted",
+      "width": 112,
+      "frames": 109,
+      "bytes": 580895,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "eb1eab526fdd1071711b3b728893db795e11572a796ea79c40014d7d59411b7a",
+      "uniqueDecoded": 38,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/disconnected",
+      "width": 112,
+      "frames": 144,
+      "bytes": 45456,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "03f37e8e40196b97d526371c562db6f0d548336816974b955ff1b8e7cd6db957",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/dizzy",
+      "width": 112,
+      "frames": 144,
+      "bytes": 2173676,
+      "bounds": [
+        3,
+        17,
+        108,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c4c00909c4ab44d68b00f1b7160bad75d5074dbf512e036ed7d06d5f61037967",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/dumbbells",
+      "width": 112,
+      "frames": 144,
+      "bytes": 69953,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "05c53ec08f4722977cf89eaeaa6f0602c9d0ba39fd7ddf32dbc2563443d3bf10",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/electric",
+      "width": 112,
+      "frames": 144,
+      "bytes": 2135355,
+      "bounds": [
+        2,
+        18,
+        109,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1dbbee17fa43efa6551b206ce293f1779c4b0fc85d19b436d9bb5a4e98f60e37",
+      "uniqueDecoded": 66,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/energised",
+      "width": 112,
+      "frames": 83,
+      "bytes": 144839,
+      "bounds": [
+        3,
+        15,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ed690f84f87f172dc5dd22bf3728e93ef22dd890b9a366adacea8ad8d202a1ac",
+      "uniqueDecoded": 83,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/error",
+      "width": 112,
+      "frames": 105,
+      "bytes": 191826,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9762bd565717017aa6ae615b6bc46a8c6598a70f8f67527680aa4e69e551a18a",
+      "uniqueDecoded": 52,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/excited",
+      "width": 112,
+      "frames": 109,
+      "bytes": 649978,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "6b65a794d4379444a8c3fa75c3044c8e20be3e5ecfc418c0c10b94f5bade4b2d",
+      "uniqueDecoded": 24,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/finished",
+      "width": 112,
+      "frames": 73,
+      "bytes": 74006,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "545510dac134bcf9880b72050eb24277c1bbde8af6847efabd39446c034c25a7",
+      "uniqueDecoded": 13,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/frozen",
+      "width": 112,
+      "frames": 144,
+      "bytes": 2171910,
+      "bounds": [
+        2,
+        18,
+        109,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3418c39d336ca05b4a877742e823d4d63802605955e98923fd5816175b884847",
+      "uniqueDecoded": 34,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/frustrated",
+      "width": 112,
+      "frames": 109,
+      "bytes": 443741,
+      "bounds": [
+        3,
+        17,
+        108,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "57af0c4eba6307d4a82fab646c6ec089dc7903ff13171a5d5c5b895390c76dc7",
+      "uniqueDecoded": 76,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/hello",
+      "width": 112,
+      "frames": 52,
+      "bytes": 35151,
+      "bounds": [
+        3,
+        15,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "bed4fbb4440acd599665cc4036be1597de3fa3d3e1a2a325174dd311e0020f2d",
+      "uniqueDecoded": 48,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/idea",
+      "width": 112,
+      "frames": 115,
+      "bytes": 353591,
+      "bounds": [
+        3,
+        2,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c66dbe02d842eeb7faee0728245fd745890976d8470f922a40fac55b2163e78a",
+      "uniqueDecoded": 103,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/kick-pc",
+      "width": 112,
+      "frames": 144,
+      "bytes": 1187041,
+      "bounds": [
+        6,
+        21,
+        109,
+        88
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "326e709ac16811053990fb3325650c5eacb7b28ed5c854ae4f310f4607224a64",
+      "uniqueDecoded": 115,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/listen",
+      "width": 112,
+      "frames": 125,
+      "bytes": 604074,
+      "bounds": [
+        8,
+        21,
+        107,
+        89
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "7cead9a7f6f19ea8f40c915637364ded0cc819debc759330f2962a118be8766d",
+      "uniqueDecoded": 120,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/love",
+      "width": 112,
+      "frames": 109,
+      "bytes": 432805,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "5c402961fe5ddf3bd0fb681aae42ce8576748f1ba09be4064c17c071f18cc658",
+      "uniqueDecoded": 38,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/low-energy",
+      "width": 112,
+      "frames": 144,
+      "bytes": 448823,
+      "bounds": [
+        3,
+        17,
+        108,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "2a4b5101b801d658288a5d9c3ebe55e9dfa6c0e4505a352f4b2a97f32c1cfdd0",
+      "uniqueDecoded": 108,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/needs-human",
+      "width": 112,
+      "frames": 126,
+      "bytes": 622176,
+      "bounds": [
+        8,
+        21,
+        107,
+        89
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ed1757404667c31cdc35770501b77fc7054058ca88501de067cdf9781f5715e4",
+      "uniqueDecoded": 126,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/oops",
+      "width": 112,
+      "frames": 52,
+      "bytes": 419345,
+      "bounds": [
+        6,
+        19,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "f270c7af243b63a8e623c2a180a72afd50a66e09c6542e40ce58b3427abd2af1",
+      "uniqueDecoded": 49,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/overheated",
+      "width": 112,
+      "frames": 144,
+      "bytes": 1795715,
+      "bounds": [
+        4,
+        21,
+        108,
+        88
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8595eaed392e08aa2f762b3ccc6c7e1db403c23785041aa8941674af3a7e5790",
+      "uniqueDecoded": 66,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/question-while-working",
+      "width": 112,
+      "frames": 144,
+      "bytes": 1874087,
+      "bounds": [
+        5,
+        21,
+        108,
+        88
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "23713faf38411b86d52c35ddabe4a8eb7f84efd5c08b3cb5083796b3bb582b8f",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/question",
+      "width": 112,
+      "frames": 126,
+      "bytes": 725539,
+      "bounds": [
+        6,
+        19,
+        107,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d110fe0f8c1d21eae77eff8cd389ce02c5c515cf61d7b766e716db5b170bd065",
+      "uniqueDecoded": 126,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/reading",
+      "width": 112,
+      "frames": 36,
+      "bytes": 53037,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3a3d147feb2b27e9738046bea5cdba2492d46b64e7773a0e4cba688e17bed6fa",
+      "uniqueDecoded": 33,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/ready",
+      "width": 112,
+      "frames": 36,
+      "bytes": 52805,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "dc2c138d53eddaba37a064b9143c4e799628e374df2ab58db2cc5413e48a45b6",
+      "uniqueDecoded": 33,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/repair",
+      "width": 112,
+      "frames": 144,
+      "bytes": 180799,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "e896704645fb3569ce4673fc3c4f352e55a78f41e6f5c20bd4f9103a575d92d0",
+      "uniqueDecoded": 72,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/sad",
+      "width": 112,
+      "frames": 144,
+      "bytes": 170859,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c6211a554aa68ee2b41c90756312c89ea558cc092b97476f65a1206193681c9c",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/scanning",
+      "width": 112,
+      "frames": 73,
+      "bytes": 120840,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "55ceb08f7d718670c5de488e2bcf20456f0535ba7256ee9e1a6f6798578c536a",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/shy",
+      "width": 112,
+      "frames": 134,
+      "bytes": 595527,
+      "bounds": [
+        3,
+        17,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d6e9bd96e23d87757e2cafe128d1cae8a8c39c056d89c97276ebb0737b4155da",
+      "uniqueDecoded": 134,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/sleeping",
+      "width": 112,
+      "frames": 144,
+      "bytes": 715515,
+      "bounds": [
+        3,
+        8,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d008b661f00c32d5b23a836446b34cf1d64e2c8bb49f699455418ab1209acbdd",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/stretch",
+      "width": 112,
+      "frames": 144,
+      "bytes": 50070,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c47036d7e1e212290aa222d074920778c4aa85bbf925938ce7725634a9c14d0a",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/surprised",
+      "width": 112,
+      "frames": 92,
+      "bytes": 308810,
+      "bounds": [
+        3,
+        15,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "0efbea0a01669f421d37caa7541c73900ca5dd7dee940ea76946f0289708e9db",
+      "uniqueDecoded": 91,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/suspicious",
+      "width": 112,
+      "frames": 45,
+      "bytes": 441731,
+      "bounds": [
+        4,
+        17,
+        107,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "aa14ca5687bd04887e91fdf86f5a7d7fcabbd058f604e8e7614282494cb64216",
+      "uniqueDecoded": 44,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/thanks",
+      "width": 112,
+      "frames": 109,
+      "bytes": 850152,
+      "bounds": [
+        3,
+        17,
+        109,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8233330c0b84c3379f1af7b4b3abf15660ab3ae29e1ce16ec39504b2222fe0fe",
+      "uniqueDecoded": 80,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/thinking",
+      "width": 112,
+      "frames": 112,
+      "bytes": 503721,
+      "bounds": [
+        3,
+        17,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "932e2fabc1fd612ebaf9efce3eaa3b4ffaf17200986ec7399a1a1699e1e6f88f",
+      "uniqueDecoded": 111,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/treadmill",
+      "width": 112,
+      "frames": 144,
+      "bytes": 2000797,
+      "bounds": [
+        3,
+        18,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "618ba888686dd9e5b25e030bc40c0c6636117d4051774ea75a9edb47b763bc7c",
+      "uniqueDecoded": 18,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/uncertain",
+      "width": 112,
+      "frames": 112,
+      "bytes": 505065,
+      "bounds": [
+        3,
+        17,
+        108,
+        93
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ed43b022bf5837194b232873c433fb3b34cabe29cafb795b65d1e141ebdb21e2",
+      "uniqueDecoded": 111,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/verify",
+      "width": 112,
+      "frames": 86,
+      "bytes": 105419,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "03f54b5037f16c9edebb8ff59eb04356b742aa3953dc6faff92ca728f92e7863",
+      "uniqueDecoded": 80,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/waiting-tool",
+      "width": 112,
+      "frames": 144,
+      "bytes": 170387,
+      "bounds": [
+        3,
+        18,
+        108,
+        91
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "4ec31a0f5ffe12cdf155d23d5c36fed56e25e3710b4e132c0b82c0e9ab8d7561",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/wink",
+      "width": 112,
+      "frames": 95,
+      "bytes": 726960,
+      "bounds": [
+        3,
+        17,
+        109,
+        92
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "6e0202c05b68c9c4e79111874f820793a8cd7050450dab8f5e1a5f5460be09cc",
+      "uniqueDecoded": 67,
+      "durationMs": 6000
+    },
+    {
+      "key": "head/working",
+      "width": 112,
+      "frames": 144,
+      "bytes": 1884236,
+      "bounds": [
+        5,
+        21,
+        108,
+        88
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "b80910a73455ec8ac2479c95ea1c5583e3ec11adfcfbd60aec27264f06ffd644",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/amused",
+      "width": 64,
+      "frames": 144,
+      "bytes": 56612,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "38b62fcc305e4b870a2a3c704ca7160554ccff86631b1c2aeec89933d3b82b40",
+      "uniqueDecoded": 7,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/angry",
+      "width": 64,
+      "frames": 144,
+      "bytes": 238473,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "11160994a30122ee26416cc7fa53bc73c8f4d4192079f5b915bd36afc2a15552",
+      "uniqueDecoded": 36,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/blocked",
+      "width": 64,
+      "frames": 73,
+      "bytes": 83642,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "52ff83ad7d7cc46d88074c12315e6c452c06fdff3537253fecd71b79a5580386",
+      "uniqueDecoded": 31,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/chair-ride",
+      "width": 64,
+      "frames": 144,
+      "bytes": 130356,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "40598c508bed1672866c65e238f907735200c7909ddb6683c78613ad6229c03e",
+      "uniqueDecoded": 37,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/coffee",
+      "width": 64,
+      "frames": 144,
+      "bytes": 30066,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "850e99eff9316f99d6a1a5fbb070bc941de0f3570db5201641cc57eab49dd46d",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/compare",
+      "width": 64,
+      "frames": 36,
+      "bytes": 35136,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "53ac46f807d89296cfdbfa65275bb61efdafe1fd232daa5bc9f2eb153fc66f64",
+      "uniqueDecoded": 33,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/confused",
+      "width": 64,
+      "frames": 111,
+      "bytes": 65373,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "584801774e00620febb91118593decc501cfa04fc6d70f57b548aa5193397fc0",
+      "uniqueDecoded": 110,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/curious",
+      "width": 64,
+      "frames": 89,
+      "bytes": 104177,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "564948c96e81cb79606f5387ad168e7b1bf435989468d333f8d4b52769f04f5a",
+      "uniqueDecoded": 54,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/delighted",
+      "width": 64,
+      "frames": 73,
+      "bytes": 39587,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ebdd8a50a81dd7ceb7f6d87b08f61f92c0972c9f168a9050817d5273fa831a75",
+      "uniqueDecoded": 13,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/disconnected",
+      "width": 64,
+      "frames": 144,
+      "bytes": 31945,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "6cece75b7fda950a19707098eb47bb13dc208ce6aec01e722515071dadb3e842",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/dizzy",
+      "width": 64,
+      "frames": 144,
+      "bytes": 231079,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "551430d0dc4752a14221bad8c5d950e48f1683342ec353ae7938652f86fd206f",
+      "uniqueDecoded": 72,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/dumbbells",
+      "width": 64,
+      "frames": 144,
+      "bytes": 52727,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "316800f6ec93b1b7ae710a1c770c14cd527292fb502ec4d3e0172e6a7f01368e",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/electric",
+      "width": 64,
+      "frames": 144,
+      "bytes": 154896,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "a4cbf70bc12ba805b37358dd5513a30b9b6e185d051b525d4660b75eaeab8c11",
+      "uniqueDecoded": 36,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/energised",
+      "width": 64,
+      "frames": 68,
+      "bytes": 27517,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "6ef6acccd032ef5cab423f15cd3f65b8542b42516dc692ac440b0e96f7816f07",
+      "uniqueDecoded": 68,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/error",
+      "width": 64,
+      "frames": 105,
+      "bytes": 140099,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9742ff1e167bedfb307cd08e0ff4aa4bc94fca220994183667b368cdbf308e7b",
+      "uniqueDecoded": 52,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/excited",
+      "width": 64,
+      "frames": 109,
+      "bytes": 89513,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "77d810902b9817f6d9fc252f358cd410d7f2a7d4f9b09f494dcc99b511590a71",
+      "uniqueDecoded": 24,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/finished",
+      "width": 64,
+      "frames": 73,
+      "bytes": 110350,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8d833e5db3f615dd018e1748c9f56ec22c55e8584f1b26e40fb7c783e980ed01",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/frozen",
+      "width": 64,
+      "frames": 144,
+      "bytes": 55998,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "247cb6c5059e18c801faffd21d9d689c3971b3e3092b31f7db471fd53e53c7d8",
+      "uniqueDecoded": 4,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/frustrated",
+      "width": 64,
+      "frames": 96,
+      "bytes": 26305,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "550580b5b98a88bd521fee48a391edf72308890a03d988bcf243c7ab4839530a",
+      "uniqueDecoded": 25,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/hello",
+      "width": 64,
+      "frames": 13,
+      "bytes": 11616,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "247ec659f1846567d3c5bb15693c61f0ea1be31839c7c3a676ec89f785b8f98b",
+      "uniqueDecoded": 11,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/idea",
+      "width": 64,
+      "frames": 73,
+      "bytes": 185159,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "6b52852a371a8eabf3cd4d0dd841847c8ab8618fb7f40f8af4e970d68382adb0",
+      "uniqueDecoded": 13,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/kick-pc",
+      "width": 64,
+      "frames": 144,
+      "bytes": 238489,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1d3dfd6e9fd73129c83ddf67d6adc10f1b86bd05b0e074fb509fe654c0315bba",
+      "uniqueDecoded": 36,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/listen",
+      "width": 64,
+      "frames": 98,
+      "bytes": 60668,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8a7a639239ffd4414dead1b5dbc73c136ac1565f153dbba6d659be919190c50a",
+      "uniqueDecoded": 60,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/love",
+      "width": 64,
+      "frames": 109,
+      "bytes": 85044,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "7f4ab401bc8286bb0ffee5c69e95c6e9f0b1091acd3e7c5f56e96114c4b30b72",
+      "uniqueDecoded": 38,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/low-energy",
+      "width": 64,
+      "frames": 144,
+      "bytes": 40683,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "52cf58eb79228dd807342de3fc54f729361e43ef14fa6b4e3199a287409145cc",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/needs-human",
+      "width": 64,
+      "frames": 73,
+      "bytes": 58065,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "37bf82f97e53c341241db54a1b8de21a81bc2709301957479a27bb4cd0102e3d",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/oops",
+      "width": 64,
+      "frames": 13,
+      "bytes": 12545,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "b8cdaaf9a088ddc8ca26ae83a7a1695a3bd66c200f122c6866fc53397d705919",
+      "uniqueDecoded": 11,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/overheated",
+      "width": 64,
+      "frames": 144,
+      "bytes": 51964,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "0ceff088d7861044464c8410b7ceec48d03127404ada7a556b6ded61ebae21fe",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/question-while-working",
+      "width": 64,
+      "frames": 144,
+      "bytes": 313123,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "d3f256c0073a3eaf565d36da57588df97dbbbd750d44c0666a1c5c5df33a639a",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/question",
+      "width": 64,
+      "frames": 110,
+      "bytes": 168968,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9932bae272f8bf668bce011701394621422cf9cd5b62813eea0287cefa46e163",
+      "uniqueDecoded": 109,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/reading",
+      "width": 64,
+      "frames": 36,
+      "bytes": 35088,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "9c44caacf3c2aaf8e013c03d3037c2a853fbacb56ab76413b0d5efa7caa54114",
+      "uniqueDecoded": 33,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/ready",
+      "width": 64,
+      "frames": 36,
+      "bytes": 34993,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "cc8f5be39fd8c2e39f64a8c73341b4cdde6913fcc00c273629b5d60e068f31f1",
+      "uniqueDecoded": 33,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/repair",
+      "width": 64,
+      "frames": 144,
+      "bytes": 126355,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "dd9c98cd0c51f182caa92be7fe7f6adce431e434733cf397502d4d4ad624b561",
+      "uniqueDecoded": 72,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/sad",
+      "width": 64,
+      "frames": 144,
+      "bytes": 118306,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c5f7283718c1d8f926733e4723cea28c0afeb252e6bf7b0464a446848968be7c",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/scanning",
+      "width": 64,
+      "frames": 73,
+      "bytes": 85132,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "97bbcadfea031fcdc7029bd43adcf0d28461567bdcf508e3182c81ab156f9a26",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/shy",
+      "width": 64,
+      "frames": 132,
+      "bytes": 141168,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "c7a7a1b63f7c7e2b2aaa8605173d41eec3d2a235b0e3b0f732b666369e651e88",
+      "uniqueDecoded": 132,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/sleeping",
+      "width": 64,
+      "frames": 144,
+      "bytes": 69887,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8c008a43376550d7d2174b02b9e35f030501b528140e3a05284cbcc1993d52f2",
+      "uniqueDecoded": 134,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/stretch",
+      "width": 64,
+      "frames": 144,
+      "bytes": 35168,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "31b4f4041eaaec3798b0d0451344779f24ac195fbc1f9602aaaa03ce12a06632",
+      "uniqueDecoded": 73,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/surprised",
+      "width": 64,
+      "frames": 89,
+      "bytes": 108547,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "44ecf497cc65a6f0f1cb3748ab0452c370785a3685cd5d364d3788effea3a47f",
+      "uniqueDecoded": 54,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/suspicious",
+      "width": 64,
+      "frames": 24,
+      "bytes": 17834,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3724fc45870d24096d851f85cf8296574f90b207f5294ea38a948e6043d46519",
+      "uniqueDecoded": 23,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/thanks",
+      "width": 64,
+      "frames": 73,
+      "bytes": 36807,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "061638d8b96fe568fa4334474ba196904d80fd6bff83bbb9fab2fd48f8e36e92",
+      "uniqueDecoded": 19,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/thinking",
+      "width": 64,
+      "frames": 93,
+      "bytes": 62103,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "8a04426506376f21b30980373404bf4376f88665b170803739810c38e43075ed",
+      "uniqueDecoded": 92,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/treadmill",
+      "width": 64,
+      "frames": 144,
+      "bytes": 126289,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "07b63a2d951bbc24aefa4bc23283a43e904db3b79a5cb952f498d5ba9e167fa5",
+      "uniqueDecoded": 10,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/uncertain",
+      "width": 64,
+      "frames": 93,
+      "bytes": 62192,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "ffb8481f8156d91ca121df937c50334d193dc3532fe1436f86fa9ffd1c741aa1",
+      "uniqueDecoded": 92,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/verify",
+      "width": 64,
+      "frames": 86,
+      "bytes": 71414,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "3d427cdab3d43d1ddd7fcd5cca3f59491689adfc5a9e02e0fcbf2589eaad4288",
+      "uniqueDecoded": 80,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/waiting-tool",
+      "width": 64,
+      "frames": 144,
+      "bytes": 45026,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "1feb904e03ed32cbcae189abf6084189f94157ddbd2642dca16e326f960918e2",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/wink",
+      "width": 64,
+      "frames": 27,
+      "bytes": 18517,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "b6d0aa3363841d11c078034ab6c251f61358c1aafe63fedaa03e68b5430247c4",
+      "uniqueDecoded": 24,
+      "durationMs": 6000
+    },
+    {
+      "key": "led/working",
+      "width": 64,
+      "frames": 144,
+      "bytes": 308197,
+      "bounds": [
+        1,
+        6,
+        62,
+        56
+      ],
+      "borderFrames": 0,
+      "stationChanges": 0,
+      "sha256": "2e22fbe1f6e900797fe698dd9d6d8f892095e45a6a2b634fb75d6ea030fe7b52",
+      "uniqueDecoded": 144,
+      "durationMs": 6000
+    }
+  ]
+}
